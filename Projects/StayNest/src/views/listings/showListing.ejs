@@ -55,10 +55,15 @@
                         <%= listing.title %>
                     </h1>
 
-                    <!-- Location -->
-                    <p class="mt-2 flex items-center gap-2 text-slate-500">
+                    <!-- Location & Category -->
+                    <div class="flex justify-between">
+                        <p class="mt-2 flex items-center gap-2 text-slate-500">
                         📍 <%= listing.location %>, <%= listing.country %>
-                    </p>
+                        </p>
+                        <p class="mt-2 flex items-center gap-2 text-slate-500">
+                            <span class="font-semibold">Category: </span><%= listing.category %>
+                        </p>
+                    </div>
                 </div>
                 <!-- Description -->
                 <div class="border-t border-slate-200 py-6">
