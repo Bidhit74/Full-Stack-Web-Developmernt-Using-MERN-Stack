@@ -12,17 +12,18 @@
         required
         class="w-full cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
     >
-        <option value="">Select a category</option>
-        <option value="Nature">Nature</option>
-        <option value="Cabins">Cabins</option>
-        <option value="Cottages">Cottages</option>
-        <option value="Lakefront">Lakefront</option>
-        <option value="Lakeside">Lakeside</option>
-        <option value="Houseboat">Houseboat</option>
-        <option value="Luxury">Luxury</option>
-        <option value="Valley">Valley</option>
-        <option value="Mountain">Mountain</option>
-        <option value="Himalayan">Himalayan</option>
-        <option value="Others">Others</option>
+       <option value="">Select a category</option>
+
+        <option value="Nature" <%= typeof listing !== "undefined" && listing?.category === "Nature" ? "selected" : "" %>>Nature</option>
+        <option value="Cabins" <%= typeof listing !== "undefined" && listing?.category === "Cabins" ? "selected" : "" %>>Cabins</option>
+        <option value="Cottages" <%= typeof listing !== "undefined" && listing?.category === "Cottages" ? "selected" : "" %>>Cottages</option>
+        <option value="Mountain" <%= typeof listing !== "undefined" && listing?.category === "Mountain" ? "selected" : "" %>>Mountain</option>
+        <option value="Lakefront" <%= typeof listing !== "undefined" && listing?.category === "Lakefront" ? "selected" : "" %>>Lakefront</option>
+        <option value="Lakeside" <%= typeof listing !== "undefined" && listing?.category === "Lakeside" ? "selected" : "" %>>Lakeside</option>
+        <option value="Valley" <%= typeof listing !== "undefined" && listing?.category === "Valley" ? "selected" : "" %>>Valley</option>
+        <option value="Himalayan" <%= typeof listing !== "undefined" && listing?.category === "Himalayan" ? "selected" : "" %>>Himalayan</option>
+        <option value="Houseboat" <%= typeof listing !== "undefined" && listing?.category === "Houseboat" ? "selected" : "" %>>Houseboat</option>
+        <option value="Luxury" <%= typeof listing !== "undefined" && listing?.category === "Luxury" ? "selected" : "" %>>Luxury</option>
+        <option value="Others" <%= typeof listing !== "undefined" && listing?.category === "Others" ? "selected" : "" %>>Others</option>
     </select>
 </section>
