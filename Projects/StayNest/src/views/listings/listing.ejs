@@ -1,10 +1,10 @@
 <% layout("layouts/head")%>
     <% title="Listings" %>
         <body>
-            <section class="flex gap-13 flex-wrap px-5 pt-8">
+            <section id="categoryBtn" class="flex gap-13 flex-wrap px-5 pt-8">
 
                 <button type="button" data-category="Trending"
-                    class="flex min-w-fit cursor-pointer flex-col items-center gap-1 border-slate-900 pb-3 text-slate-900">
+                    class="flex min-w-fit cursor-pointer flex-col items-center gap-1 border-slate-900 pb-3 text-slate-500 hover:text-slate-900 active">
                     <i class="fa-solid fa-fire text-xl"></i>
                     <span class="text-sm font-medium">Trending</span>
                 </button>
@@ -91,3 +91,4 @@
                     <%}%>
             </ul>
         </body>
+<script src="/javaScript/navRiven.js"></script>
